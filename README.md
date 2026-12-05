@@ -1,6 +1,10 @@
-# Projeto Check Fácil
+# Check Fácil
 
-Bem-vindo ao repositório do CheckFacil! Esta é uma Aplicação Web Progressiva (PWA) projetada para otimizar o gerenciamento de eventos, com foco em processos de check-in e check-out de convidados.
+**PWA para controlar a entrada e a saída de convidados em eventos.** O staff faz o check-in e o check-out pelo celular, e quem contrata a festa acompanha a lista de convidados.
+
+![React](https://img.shields.io/badge/React-TypeScript-61dafb) ![Node](https://img.shields.io/badge/Node.js-Express-5fa04e) ![MySQL](https://img.shields.io/badge/MySQL-4479a1)
+
+> Existe também a versão da organização: [ForjaCorp/checkFacil](https://github.com/ForjaCorp/checkFacil).
 
 ## Visão Geral da Estrutura
 
@@ -30,7 +34,7 @@ Este projeto é um monorepo gerenciado com Yarn Workspaces e Plug'n'Play (PnP). 
 1. Clone este repositório:
 
     ```bash
-    git clone [https://github.com/pwdbymoral/checkFacil.git](https://github.com/pwdbymoral/checkFacil.git)
+    git clone https://github.com/vinimvarjao/checkFacil.git
     cd checkFacil
     ```
 
@@ -46,7 +50,7 @@ Este projeto é um monorepo gerenciado com Yarn Workspaces e Plug'n'Play (PnP). 
     * **Server (`server/.env`)**
     * Consulte a documentação específica de cada workspace (ou o código) para as variáveis necessárias conforme o projeto evolui.
 
-4. **Configuração do Editor (VS Code):** <---- **ADICIONE AQUI**
+4. **Configuração do Editor (VS Code):**
     Para garantir que o VS Code utilize a versão correta do TypeScript gerenciada pelo Yarn PnP, siga estes passos após a instalação das dependências:
 
     1. **Instale os SDKs do Editor:**
@@ -110,4 +114,6 @@ Este projeto é um monorepo gerenciado com Yarn Workspaces e Plug'n'Play (PnP). 
 
 Por favor, siga o padrão de [Conventional Commits](https://www.conventionalcommits.org/) para as mensagens de commit e utilize feature branches para o desenvolvimento de novas funcionalidades ou correções.
 
----
+## Autor
+
+[Vinícius Varjão](https://vinimvarjao.forjacorp.com), Growth Engineer. Outros projetos em [github.com/vinimvarjao](https://github.com/vinimvarjao).
