@@ -1,10 +1,10 @@
 # Check Fácil
 
+> **Repositório arquivado.** O Check Fácil continua em desenvolvimento ativo em [ForjaCorp/checkFacil](https://github.com/ForjaCorp/checkFacil). Esta cópia fica só como histórico.
+
 **PWA para controlar a entrada e a saída de convidados em eventos.** O staff faz o check-in e o check-out pelo celular, e quem contrata a festa acompanha a lista de convidados.
 
 ![React](https://img.shields.io/badge/React-TypeScript-61dafb) ![Node](https://img.shields.io/badge/Node.js-Express-5fa04e) ![MySQL](https://img.shields.io/badge/MySQL-4479a1)
-
-> Existe também a versão da organização: [ForjaCorp/checkFacil](https://github.com/ForjaCorp/checkFacil).
 
 ## Visão Geral da Estrutura
 
